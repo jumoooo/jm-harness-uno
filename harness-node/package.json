@@ -1,0 +1,12 @@
+{
+  "name": "harness-node",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "bin": {
+    "harness": "./bin/harness.js"
+  },
+  "scripts": {
+    "harness": "node ./bin/harness.js"
+  }
+}

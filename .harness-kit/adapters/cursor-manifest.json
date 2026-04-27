@@ -1,0 +1,7 @@
+{
+  "adapter": "cursor",
+  "schema_version": "2026-04-v1",
+  "kit_version": "1.0.0",
+  "generated_at_utc": "2026-04-27T12:40:15.887Z",
+  "notes": "프로젝트 로컬 규칙은 core-assets로 병합됨. 전역 Cursor 설정은 수정하지 않음."
+}

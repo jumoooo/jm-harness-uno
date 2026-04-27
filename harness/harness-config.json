@@ -1,0 +1,34 @@
+{
+  "schema_version": "2026-04-v1",
+  "kit_version": "1.0.0",
+  "core_assets_root": "core-assets",
+  "runs_log": {
+    "path_relative": ".harness-kit/harness-runs.jsonl",
+    "require_evidence_ref": true
+  },
+  "gate": {
+    "evidence_relative": ".harness-kit/artifacts/gate-evidence.json",
+    "exit_codes": { "PASS": 0, "FAIL": 2, "EXCEPTION": 3 },
+    "mandatory_adapter_artifacts": [
+      ".harness-kit/adapters/cursor-manifest.json",
+      ".harness-kit/claude-desktop/MANUAL_APPLY.md",
+      ".harness-kit/system-prompt/GENERIC_SYSTEM_PROMPT.md"
+    ]
+  },
+  "adapters": {
+    "cursor": {
+      "compatible_schema_versions": ["2026-04-v1"],
+      "min_kit_version": "1.0.0",
+      "manifest_relative": ".harness-kit/adapters/cursor-manifest.json"
+    },
+    "claude_desktop": {
+      "compatible_schema_versions": ["2026-04-v1"],
+      "policy": "project_local_only",
+      "output_dir": ".harness-kit/claude-desktop"
+    },
+    "system_prompt": {
+      "compatible_schema_versions": ["2026-04-v1"],
+      "output_file": ".harness-kit/system-prompt/GENERIC_SYSTEM_PROMPT.md"
+    }
+  }
+}

@@ -1,0 +1,3 @@
+scenario=clean
+status=PASS
+note=identical output baseline

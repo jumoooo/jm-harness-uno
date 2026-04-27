@@ -1,0 +1,11 @@
+{
+  "decision": "FAIL",
+  "checks": {
+    "mandatory_adapter_artifacts": {
+      "status": "FAIL",
+      "missing": [
+        ".harness-kit/adapters/cursor-manifest.json"
+      ]
+    }
+  }
+}
